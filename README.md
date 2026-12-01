@@ -1,16 +1,106 @@
-# React + Vite
+### DevScout is a job search application built to help developers discover software engineering opportunities in Michigan and across the United States. It aggregates job listings from multiple company career platforms into one searchable dashboard, making it easier to explore opportunities, filter results, and keep track of interesting positions.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌐 Live Demo: https://devscout-alpha.vercel.app/
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Multi-source Job Listings: Aggregates job postings from multiple company career platforms.
 
-## React Compiler
+Search Functionality: Search for software development roles by keyword.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Location Filtering: Find opportunities in Michigan and eligible remote positions.
 
-## Expanding the ESLint configuration
+Experience Filters: Filter listings by experience level.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Workplace Filters: Explore remote, hybrid, and on-site opportunities.
+
+Company Filtering: Narrow results by employer.
+
+Save Jobs: Save interesting opportunities and revisit them later.
+
+Application Links: Navigate directly to employer application pages.
+
+Responsive Design: Optimized for desktop and mobile devices.
+
+## Tech Stack
+
+- Frontend
+
+- React
+
+- Vite
+
+- JavaScript
+
+- CSS
+
+- Backend
+
+- Node.js
+
+- Express.js
+
+# REST APIs
+
+- Data Sources
+
+- Greenhouse
+
+- Lever
+
+- Ashby
+
+- SmartRecruiters
+
+# Deployment
+
+Vercel
+
+GitHub
+
+# Getting Started
+
+To run DevScout locally:
+
+1. Clone the repository
+
+git clone https://github.com/Jantioho26/devscout.git
+
+2. Navigate into the project
+
+cd devscout
+
+3. Install dependencies
+
+npm install
+
+4. Start the development environment
+
+npm run dev
+
+The frontend runs through Vite, while the Express backend serves the job search API.
+
+### Project Highlights
+
+Integrated multiple external job board APIs into a unified application.
+
+Built an Express backend to retrieve, filter, and organize job listings.
+
+Implemented job filtering and search functionality.
+
+Added saved-job functionality using browser local storage.
+
+Deployed a full-stack application using Vercel.
+
+Designed a responsive interface for desktop and mobile users.
+
+## Future Improvements
+
+Add additional job board integrations.
+
+Improve job matching and filtering.
+
+Add more detailed job descriptions and salary information where available.
+
+Introduce user accounts and cloud-based saved jobs.
+
